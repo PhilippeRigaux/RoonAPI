@@ -1,0 +1,15 @@
+# SwiftPM and Xcode
+.build/
+**/.swiftpm/configuration/registries.json
+**/.swiftpm/xcode/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# macOS metadata
+.DS_Store
+
+# Local release outputs and reference files
+/dist/
+/.local-originals/
+/Image ChatGPT 4 d*c. 2026, 22_11_25.png
